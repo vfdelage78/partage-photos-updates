@@ -1,14 +1,14 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.4",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.3/partage-photos-0.6.3.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.3/PARTAGE-PHOTOS-WORDPRESS-0.6.3.zip",
-  "fire_tv_version": "0.6.3",
-  "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.3/Partage-Photos-Fire-TV-0.6.3.apk",
-  "fire_tv_notes": "Correction du lien TV vide qui ouvrait le site internet au lieu de l’écran avec le QR code.",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.4/partage-photos-0.6.4.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.4/PARTAGE-PHOTOS-WORDPRESS-0.6.4.zip",
+  "fire_tv_version": "0.6.4",
+  "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.4/Partage-Photos-Fire-TV-0.6.4.apk",
+  "fire_tv_notes": "Le mode automatique ouvre désormais la session WordPress la plus récente sans recopier son long lien TV.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.3",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.4",
   "minimum_version": "0.1.0",
-  "notes": "Deux boutons distincts sur smartphone : prendre une photo avec la caméra ou choisir une photo existante dans la galerie."
+  "notes": "Ajout du mode TV automatique utilisant la session la plus récente."
 }
