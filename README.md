@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.4.1 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.4.2 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Cette version ajoute un système de mise à jour dans l’application Fire TV 0.3.2 : version visible, fenêtre de nouveautés et alerte lorsqu’une nouvelle version est disponible.
+Cette version affiche le logo et un QR code d’accès au portail participants directement sur l’écran TV. Le QR code est généré localement.
