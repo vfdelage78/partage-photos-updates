@@ -1,14 +1,14 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.2/partage-photos-0.7.2.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.2/PARTAGE-PHOTOS-WORDPRESS-0.7.2.zip",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.3/partage-photos-0.7.3.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.3/PARTAGE-PHOTOS-WORDPRESS-0.7.3.zip",
   "fire_tv_version": "0.7.0",
   "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/Partage-Photos-Fire-TV-0.7.0.apk",
   "fire_tv_notes": "Numéro aligné avec le plugin 0.7.0, avec les protections du mode automatique et de la WebView.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.7.2",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.7.3",
   "minimum_version": "0.1.0",
-  "notes": "Le téléchargement des photos contourne désormais entièrement l’API REST WordPress responsable de la page d’erreur critique."
+  "notes": "L’archive ZIP est maintenant envoyée progressivement au navigateur, sans fichier temporaire, double lecture ni dépendance serveur."
 }
