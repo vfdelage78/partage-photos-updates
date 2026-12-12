@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.5.1 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.5.2 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Cette version permet au modérateur de supprimer définitivement les photos en attente ou déjà diffusées.
+Cette version ajoute le téléchargement de toutes les photos au format ZIP directement depuis la page modérateur.
