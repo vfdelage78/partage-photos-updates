@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.3.0 (prototype)**. Consultez la section **Releases** pour télécharger l’archive ou l’application Fire TV.
+La version disponible est **0.4.0 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Cette version fournit le serveur autonome, le lien mobile, le diaporama TV, le téléchargement ZIP, la variante WordPress et l’application APK pour les appareils Fire TV utilisant Fire OS.
+Cette version ajoute un espace animateur avec la procédure Firestick et une file de modération avant diffusion. L’APK reste en version 0.3.0 pour les appareils Fire TV utilisant Fire OS.
