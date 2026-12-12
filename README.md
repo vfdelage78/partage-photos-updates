@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.4.4 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.4.5 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Cette version affiche le logo de l’application sur le portail participants et l’utilise comme icône des pages publiques.
+Cette version ajoute un lien visible « Gérer les sessions » directement sous le nom du plugin dans WordPress.
