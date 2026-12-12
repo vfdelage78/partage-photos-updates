@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.4.5 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.5.0 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Cette version ajoute un lien visible « Gérer les sessions » directement sous le nom du plugin dans WordPress.
+Cette version introduit un portail de gestion autonome avec une barre latérale dédiée, séparé visuellement du back-office WordPress.
