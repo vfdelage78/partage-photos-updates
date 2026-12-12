@@ -1,14 +1,14 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/partage-photos-0.7.0.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/PARTAGE-PHOTOS-WORDPRESS-0.7.0.zip",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.1/partage-photos-0.7.1.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.1/PARTAGE-PHOTOS-WORDPRESS-0.7.1.zip",
   "fire_tv_version": "0.7.0",
   "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/Partage-Photos-Fire-TV-0.7.0.apk",
   "fire_tv_notes": "Numéro aligné avec le plugin 0.7.0, avec les protections du mode automatique et de la WebView.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.7.0",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.7.1",
   "minimum_version": "0.1.0",
-  "notes": "Mise à jour de sécurité : accès automatique réservé à l’application TV, pages privées non indexables, anti-fuite des liens, politique CSP et limitation des abus de stockage."
+  "notes": "Le téléchargement groupé utilise désormais un générateur ZIP autonome, sans dépendre des extensions ZIP de l’hébergement."
 }
