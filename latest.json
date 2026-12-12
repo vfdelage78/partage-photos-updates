@@ -1,13 +1,13 @@
 {
-  "version": "0.5.2",
+  "version": "0.6.0",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.5.2/partage-photos-0.5.2.zip",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.0/partage-photos-0.6.0.zip",
   "fire_tv_version": "0.3.2",
   "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.3.0/Partage-Photos-Fire-TV-0.3.0.apk",
   "fire_tv_notes": "Nouveau logo, numéro de version visible, fenêtre décrivant les nouveautés et recherche automatique des futures mises à jour.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.5.2",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.0",
   "minimum_version": "0.1.0",
-  "notes": "Téléchargement ZIP de toutes les photos depuis le lien modérateur."
+  "notes": "Personnalisation de l’écran TV et du QR code depuis le lien animateur."
 }
