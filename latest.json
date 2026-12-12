@@ -1,14 +1,14 @@
 {
-  "version": "0.6.8",
+  "version": "0.6.9",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.8/partage-photos-0.6.8.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.8/PARTAGE-PHOTOS-WORDPRESS-0.6.8.zip",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.9/partage-photos-0.6.9.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.9/PARTAGE-PHOTOS-WORDPRESS-0.6.9.zip",
   "fire_tv_version": "0.6.5",
   "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.5/Partage-Photos-Fire-TV-0.6.5.apk",
   "fire_tv_notes": "Au démarrage, l’application ouvre directement la session WordPress la plus récente et son QR code, sans saisie ni copie de lien.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.8",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.9",
   "minimum_version": "0.1.0",
-  "notes": "Le diaporama affiche maintenant les photos en pêle-mêle : dimensions contenues, positions et inclinaisons aléatoires, avec superposition des images."
+  "notes": "La modération devient optionnelle pour chaque session. En mode diffusion directe, les photos apparaissent sans validation préalable."
 }
