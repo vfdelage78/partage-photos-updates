@@ -1,14 +1,14 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.2/partage-photos-0.6.2.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.2/PARTAGE-PHOTOS-WORDPRESS-0.6.2.zip",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.3/partage-photos-0.6.3.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.3/PARTAGE-PHOTOS-WORDPRESS-0.6.3.zip",
   "fire_tv_version": "0.6.2",
   "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.3.0/Partage-Photos-Fire-TV-0.3.0.apk",
   "fire_tv_notes": "Numérotation alignée avec le plugin, nouvel écran moderne avec le logo et signature stable pour les prochaines mises à jour.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.2",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.3",
   "minimum_version": "0.1.0",
-  "notes": "Ajout du popup et du bouton de vérification des mises à jour WordPress."
+  "notes": "Deux boutons distincts sur smartphone : prendre une photo avec la caméra ou choisir une photo existante dans la galerie."
 }

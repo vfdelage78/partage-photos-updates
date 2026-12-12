@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.6.2 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.6.3 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Cette version affiche la version installée et signale automatiquement les futures mises à jour. L’application Fire TV porte désormais également le numéro 0.6.2 et utilise une signature stable.
+Cette version propose séparément la prise de photo et le choix d’une image existante sur smartphone. L’application Fire TV reste en version 0.6.2 avec une signature stable.
