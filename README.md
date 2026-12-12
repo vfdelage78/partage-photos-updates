@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.1.0 (prototype)**. Consultez la section **Releases** pour télécharger l’archive.
+La version disponible est **0.2.0 (prototype)**. Consultez la section **Releases** pour télécharger l’archive.
 
-Cette première version fournit le serveur, le lien mobile, le diaporama TV et le téléchargement ZIP. L’application Fire TV native sera publiée dans une version ultérieure.
+Cette version fournit le serveur autonome, le lien mobile, le diaporama TV, le téléchargement ZIP et une variante WordPress discrète de type « must-use ». L’application Fire TV native sera publiée dans une version ultérieure.
