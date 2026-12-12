@@ -1,9 +1,10 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.2.0/partage-photos-0.2.0.zip",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.2.0",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.3.0/partage-photos-0.3.0.zip",
+  "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.3.0/Partage-Photos-Fire-TV-0.3.0.apk",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.3.0",
   "minimum_version": "0.1.0",
-  "notes": "Ajout de l’extension WordPress discrète, avec stockage privé hors médiathèque."
+  "notes": "Ajout de l’application Fire TV pour Fire OS, installable par Downloader."
 }
