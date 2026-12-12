@@ -1,14 +1,14 @@
 {
-  "version": "0.6.10",
+  "version": "0.7.0",
   "channel": "prototype",
   "published_at": "2026-12-12T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.10/partage-photos-0.6.10.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.10/PARTAGE-PHOTOS-WORDPRESS-0.6.10.zip",
-  "fire_tv_version": "0.6.5",
-  "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.6.5/Partage-Photos-Fire-TV-0.6.5.apk",
-  "fire_tv_notes": "Au démarrage, l’application ouvre directement la session WordPress la plus récente et son QR code, sans saisie ni copie de lien.",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/partage-photos-0.7.0.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/PARTAGE-PHOTOS-WORDPRESS-0.7.0.zip",
+  "fire_tv_version": "0.6.6",
+  "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.7.0/Partage-Photos-Fire-TV-0.6.6.apk",
+  "fire_tv_notes": "Version de sécurité requise pour le mode automatique : WebView durcie et identification de l’application Fire TV.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.6.10",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.7.0",
   "minimum_version": "0.1.0",
-  "notes": "Correction du téléchargement de toutes les photos : création ZIP sécurisée et méthode de secours compatible avec davantage d’hébergements WordPress."
+  "notes": "Mise à jour de sécurité : accès automatique réservé à l’application TV, pages privées non indexables, anti-fuite des liens, politique CSP et limitation des abus de stockage."
 }
