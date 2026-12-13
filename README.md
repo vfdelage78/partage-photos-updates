@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.9.1 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.9.2 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Le plugin WordPress 0.9.1 ajoute une identité visuelle dédiée aux espaces Animateur et Modérateur. L’application Fire TV reste en version 0.7.0.
+Le plugin WordPress 0.9.2 permet de rendre facultatif le choix d’une photo existante. L’application Fire TV reste en version 0.7.0.
