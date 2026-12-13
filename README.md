@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.9.5 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.9.6 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Le plugin WordPress 0.9.5 généralise les notifications de mise à jour sur tous les portails web. L’application Fire TV reste en version 0.7.0.
+Le plugin WordPress 0.9.6 ajoute un fond illustré responsive au thème Noël. L’application Fire TV reste en version 0.7.0.
