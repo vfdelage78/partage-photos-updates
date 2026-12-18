@@ -1,14 +1,14 @@
 {
-  "version": "0.9.13",
+  "version": "0.9.14",
   "channel": "prototype",
   "published_at": "2026-12-13T00:00:00+01:00",
-  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.9.13/partage-photos-0.9.13.zip",
-  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.9.13/PARTAGE-PHOTOS-WORDPRESS-0.9.13.zip",
-  "fire_tv_version": "0.9.13",
+  "download_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.9.14/partage-photos-0.9.14.zip",
+  "wordpress_plugin_url": "https://github.com/vfdelage78/partage-photos-updates/releases/download/v0.9.14/PARTAGE-PHOTOS-WORDPRESS-0.9.14.zip",
+  "fire_tv_version": "0.9.14",
   "fire_tv_apk_url": "https://github.com/vfdelage78/partage-photos-updates/releases/latest/download/Partage-Photos-Fire-TV.apk",
   "fire_tv_notes": "Version Firestick synchronisee automatiquement avec le plugin WordPress.",
   "downloader_code": "8788317",
-  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.9.13",
+  "release_url": "https://github.com/vfdelage78/partage-photos-updates/releases/tag/v0.9.14",
   "minimum_version": "0.1.0",
   "notes": "Le fond rouge de Noël est désormais activé automatiquement sur l'écran QR des sessions Noël, avec contournement du cache Firestick."
 }
