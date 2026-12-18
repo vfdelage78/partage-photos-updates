@@ -6,6 +6,6 @@ Le développement et les données des événements ne sont pas publics. Aucune p
 
 ## Version actuelle
 
-La version disponible est **0.9.13 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
+La version disponible est **0.9.14 (prototype)**. Consultez la section **Releases** pour télécharger l’archive, l’extension WordPress ou l’application Fire TV.
 
-Les versions WordPress et Fire TV 0.9.13 sont synchronisées. La tuile 16/9 « Partage Photos » est déclarée directement sur l’activité Leanback utilisée pour lancer l’application depuis l’accueil Firestick.
+Les versions WordPress et Fire TV 0.9.14 sont synchronisées. Après le scan du QR code, la page participants propose désormais son installation sur l’écran d’accueil des smartphones Android et iPhone.
